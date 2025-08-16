@@ -1,0 +1,29 @@
+# Tremor – Solar
+
+## Getting started
+
+1. Install the dependencies. We recommend using pnpm. If you want to use `npm`,
+   just replace `pnpm` with `npm`.
+
+```bash
+pnpm install
+```
+
+2. Then, start the development server:
+
+```bash
+pnpm run dev
+```
+
+3. Visit [http://localhost:3000](http://localhost:3000) in your browser to view
+   the template.
+
+
+
+
+For a deeper understanding of the technologies used in this template, check out
+the resources listed below:
+
+- [Tailwind CSS v4 beta](https://tailwindcss.com) - A utility-first CSS framework
+- [Next.js](https://nextjs.org/docs) - Next.js documentation
+- [Radix UI](https://www.radix-ui.com) - Radix UI Website
